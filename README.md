@@ -1,8 +1,8 @@
-<p align="center"><img src="header.svg" width="100%" alt="Rithish R, ECE student at VCET Ooty"></p>
+<p align="center"><img src="header.svg" width="100%" alt="Rithish R, ECE student at VCET Madurai"></p>
 
 ## 👋 About Me
 
-I'm an **Electronics and Communication Engineering** student at **VCET, Ooty**, curious about how things work from the fundamentals up. I enjoy bringing **hardware and software together** to solve real-world problems.
+I'm an **Electronics and Communication Engineering** student at **VCET, Madurai**, curious about how things work from the fundamentals up. I enjoy bringing **hardware and software together** to solve real-world problems.
 
 - 🌐 Learning **JavaScript** for full stack development
 - 🐍 Exploring **Python and AI/ML** with NumPy and Pandas
