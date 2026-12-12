@@ -53,7 +53,7 @@ To become a skilled **Full Stack Developer** with strong expertise in **Embedded
 
 <!-- Replace the two placeholders below -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rithish-r-883651381?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)]
-(rrithish530@gmail.com)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rrithish530@gmail.com)
+
 
 <p align="center"><img src="footer.svg" width="100%" alt="Learn, build, break, improve"></p>
