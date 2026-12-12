@@ -15,6 +15,9 @@ I'm an **Electronics and Communication Engineering** student at **VCET, Madurai*
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-0f1b30?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/badge/Python-0f1b30?style=for-the-badge&logo=python&logoColor=3776AB)
+![C/C++](https://img.shields.io/badge/C-0f1b30?style=for-the-badge&logo=c&logoColor=A8B9CC)(https://img.shields.io/badge/C%2B%2B-0f1b30?style=for-the-badge&logo=cplusplus&logoColor=00599C)
+
+
 
 **Data and AI/ML**
 
@@ -49,7 +52,7 @@ To become a skilled **Full Stack Developer** with strong expertise in **Embedded
 
 <!-- Replace the two placeholders below -->
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/rithish-r-883651381?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)]
+![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)
 (mail to: rrithish530@gmail.com)
 
 <p align="center"><img src="footer.svg" width="100%" alt="Learn, build, break, improve"></p>
